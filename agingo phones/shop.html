@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Apple Devices Catalog | AGINGO PHONES & ACCESSORIES</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="navbar">
+            <a href="index.html" class="logo">AGINGO <span>PHONES</span></a>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="shop.html" class="active">Shop</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="cart-icon-container">
+                <a href="cart.html" class="cart-icon">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span id="cart-count">0</span>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <div class="catalog-container container">
+        <aside class="sidebar">
+            <h3>Categories</h3>
+            <ul>
+                <li><a href="shop.html" class="active-category"><i class="fas fa-mobile-alt"></i> All Devices</a></li>
+                <li><a href="#"><i class="fas fa-chevron-right"></i> iPhone 15 Series</a></li>
+                <li><a href="#"><i class="fas fa-chevron-right"></i> iPhone 14 Series</a></li>
+                <li><a href="#"><i class="fas fa-chevron-right"></i> iPhone 13 Series</a></li>
+                <li><a href="#"><i class="fas fa-laptop"></i> Laptops</a></li>
+                <li><a href="#"><i class="fas fa-clock"></i> Apple Watches</a></li>
+                <li><a href="#"><i class="fas fa-plug"></i> Accessories</a></li>
+            </ul>
+        </aside>
+
+        <main class="products-showcase">
+            <h2 class="page-title">Apple Devices Catalog</h2>
+            
+            <!-- Real-time Dynamic Search Bar -->
+            <div class="search-wrapper">
+                <div class="search-bar-container">
+                    <i class="fas fa-search"></i>
+                    <input type="text" id="search-input" class="search-input" placeholder="Search iPhones, Laptops, Apple Watches...">
+                </div>
+            </div>
+
+            <div class="catalog-grid">
+                
+                <!-- iPhone 15 Pro Max (eSIM) -->
+                <div class="product-card" data-id="iphone-15-pm-esim" data-name="iPhone 15 Pro Max (eSIM)" data-price="8300" data-image="img/15 pm.jpeg">
+                    <div class="product-img-wrapper">
+                        <img src="img/15 pm.jpeg" alt="iPhone 15 Pro Max">
+                    </div>
+                    <h3>iPhone 15 Pro Max</h3>
+                    <div class="product-spec">eSIM | 256GB</div>
+                    <p class="price">GH₵8,300</p>
+                    <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add To Cart</button>
+                </div>
+
+                <!-- iPhone 15 Pro Max (Physical SIM) -->
+                <div class="product-card" data-id="iphone-15-pm-physical" data-name="iPhone 15 Pro Max (Physical SIM)" data-price="9300" data-image="img/15 pm.jpeg">
+                    <div class="product-img-wrapper">
+                        <img src="img/15 pm.jpeg" alt="iPhone 15 Pro Max">
+                    </div>
+                    <h3>iPhone 15 Pro Max</h3>
+                    <div class="product-spec">Physical SIM | 256GB</div>
+                    <p class="price">GH₵9,300</p>
+                    <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add To Cart</button>
+                </div>
+
+                <!-- iPhone 13 Pro Max -->
+                <div class="product-card" data-id="iphone-13-pm" data-name="iPhone 13 Pro Max" data-price="5200" data-image="img/13 PM.jpeg">
+                    <div class="product-img-wrapper">
+                        <img src="img/13 PM.jpeg" alt="iPhone 13 Pro Max">
+                    </div>
+                    <h3>iPhone 13 Pro Max</h3>
+                    <div class="product-spec">Physical SIM | 128GB</div>
+                    <p class="price">GH₵5,200</p>
+                    <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add To Cart</button>
+                </div>
+
+                <!-- iPhone 14 Pro Max (128GB) -->
+                <div class="product-card" data-id="iphone-14-pm-128" data-name="iPhone 14 Pro Max (128GB)" data-price="6800" data-image="img/14 pm.jpeg">
+                    <div class="product-img-wrapper">
+                        <img src="img/14 pm.jpeg" alt="iPhone 14 Pro Max">
+                    </div>
+                    <h3>iPhone 14 Pro Max</h3>
+                    <div class="product-spec">Physical SIM | 128GB</div>
+                    <p class="price">GH₵6,800</p>
+                    <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add To Cart</button>
+                </div>
+
+                <!-- iPhone 14 Pro Max (256GB) -->
+                <div class="product-card" data-id="iphone-14-pm-256" data-name="iPhone 14 Pro Max (256GB)" data-price="7200" data-image="img/14 pm.jpeg">
+                    <div class="product-img-wrapper">
+                        <img src="img/14 pm.jpeg" alt="iPhone 14 Pro Max">
+                    </div>
+                    <h3>iPhone 14 Pro Max</h3>
+                    <div class="product-spec">Physical SIM | 256GB</div>
+                    <p class="price">GH₵7,200</p>
+                    <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add To Cart</button>
+                </div>
+
+                <!-- iPhone 13 -->
+                <div class="product-card" data-id="iphone-13" data-name="iPhone 13" data-price="3550" data-image="img/IP13.jpeg">
+                    <div class="product-img-wrapper">
+                        <img src="img/IP13.jpeg" alt="iPhone 13">
+                    </div>
+                    <h3>iPhone 13</h3>
+                    <div class="product-spec">Physical SIM | 128GB</div>
+                    <p class="price">GH₵3,550</p>
+                    <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add To Cart</button>
+                </div>
+
+                <!-- iPhone 16 (Physical) -->
+                <div class="product-card" data-id="iphone-16-physical" data-name="iPhone 16 (Physical SIM)" data-price="8000" data-image="img/IPHONE 16.jpeg">
+                    <div class="product-img-wrapper">
+                        <img src="img/IPHONE 16.jpeg" alt="iPhone 16">
+                    </div>
+                    <h3>iPhone 16</h3>
+                    <div class="product-spec">Physical SIM | 128GB</div>
+                    <p class="price">GH₵8,000</p>
+                    <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add To Cart</button>
+                </div>
+
+                <!-- iPhone 16 (eSIM) -->
+                <div class="product-card" data-id="iphone-16-esim" data-name="iPhone 16 (eSIM)" data-price="7500" data-image="img/IPHONE 16.jpeg">
+                    <div class="product-img-wrapper">
+                        <img src="img/IPHONE 16.jpeg" alt="iPhone 16">
+                    </div>
+                    <h3>iPhone 16</h3>
+                    <div class="product-spec">eSIM | 128GB</div>
+                    <p class="price">GH₵7,500</p>
+                    <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add To Cart</button>
+                </div>
+
+                <!-- iPhone 17 AIR -->
+                <div class="product-card" data-id="iphone-17-air" data-name="iPhone 17 AIR" data-price="12000" data-image="img/IP 17 AIR.jpeg">
+                    <div class="product-img-wrapper">
+                        <img src="img/IP 17 AIR.jpeg" alt="iPhone 17 AIR">
+                    </div>
+                    <h3>iPhone 17 AIR</h3>
+                    <div class="product-spec">eSIM | 128GB</div>
+                    <p class="price">GH₵12,000</p>
+                    <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add To Cart</button>
+                </div>
+
+                <!-- iPhone 12 Pro Max -->
+                <div class="product-card" data-id="iphone-12-pm" data-name="iPhone 12 Pro Max" data-price="4200" data-image="img/ip 12 pm.jpeg">
+                    <div class="product-img-wrapper">
+                        <img src="img/ip 12 pm.jpeg" alt="iPhone 12 Pro Max">
+                    </div>
+                    <h3>iPhone 12 Pro Max</h3>
+                    <div class="product-spec">Physical SIM | 128GB</div>
+                    <p class="price">GH₵4,200</p>
+                    <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add To Cart</button>
+                </div>
+
+                <!-- iPhone 12 Pro -->
+                <div class="product-card" data-id="iphone-12-pro" data-name="iPhone 12 Pro" data-price="3500" data-image="img/ip 12 p.jpeg">
+                    <div class="product-img-wrapper">
+                        <img src="img/ip 12 p.jpeg" alt="iPhone 12 Pro">
+                    </div>
+                    <h3>iPhone 12 Pro</h3>
+                    <div class="product-spec">Physical SIM | 128GB</div>
+                    <p class="price">GH₵3,500</p>
+                    <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add To Cart</button>
+                </div>
+
+                <!-- Apple Watch Series 9 -->
+                <div class="product-card" data-id="apple-watch-s9" data-name="Apple Watch Series 9 (45mm)" data-price="4800" data-image="img/logo A.jpeg">
+                    <div class="product-img-wrapper">
+                        <img src="img/logo A.jpeg" alt="Apple Watch Series 9" style="padding: 10px; opacity: 0.85;">
+                    </div>
+                    <h3>Apple Watch Series 9</h3>
+                    <div class="product-spec">Smartwatches | 45mm GPS</div>
+                    <p class="price">GH₵4,800</p>
+                    <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add To Cart</button>
+                </div>
+
+                <!-- MacBook Pro M3 Laptop -->
+                <div class="product-card" data-id="macbook-pro-m3" data-name="MacBook Pro M3 Laptop" data-price="16500" data-image="img/logo A.jpeg">
+                    <div class="product-img-wrapper">
+                        <img src="img/logo A.jpeg" alt="MacBook Pro M3" style="padding: 10px; opacity: 0.85;">
+                    </div>
+                    <h3>MacBook Pro M3 Laptop</h3>
+                    <div class="product-spec">Laptops | 8GB Ram | 512GB SSD</div>
+                    <p class="price">GH₵16,500</p>
+                    <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add To Cart</button>
+                </div>
+
+                <!-- Apple 20W USB-C Charger Accessory -->
+                <div class="product-card" data-id="apple-charger-20w" data-name="Apple 20W USB-C Fast Charger" data-price="350" data-image="img/logo A.jpeg">
+                    <div class="product-img-wrapper">
+                        <img src="img/logo A.jpeg" alt="Apple 20W Charger" style="padding: 10px; opacity: 0.85;">
+                    </div>
+                    <h3>Apple 20W USB-C Charger</h3>
+                    <div class="product-spec">Accessories | 20W Fast Charge</div>
+                    <p class="price">GH₵350</p>
+                    <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add To Cart</button>
+                </div>
+
+            </div>
+        </main>
+    </div>
+
+    <footer>
+        <div class="container footer-content">
+            <a href="index.html" class="logo">AGINGO <span>PHONES</span></a>
+            <div class="social-links">
+                <a href="#" class="social-icon facebook" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                <a href="#" class="social-icon instagram" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                <a href="#" class="social-icon tiktok" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+                <a href="#" class="social-icon x-twitter" aria-label="X (Twitter)"><i class="fab fa-x-twitter"></i></a>
+                <a href="#" class="social-icon snapchat" aria-label="Snapchat"><i class="fab fa-snapchat"></i></a>
+            </div>
+            <p>&copy; 2026 AGINGO PHONES & ACCESSORIES. All Rights Reserved. Designed for Visual Excellence.</p>
+        </div>
+    </footer>
+
+    <script src="javascript/app.js"></script>
+</body>
+
+</html>

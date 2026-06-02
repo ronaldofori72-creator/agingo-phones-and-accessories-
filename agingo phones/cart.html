@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your Shopping Cart | AGINGO PHONES & ACCESSORIES</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="navbar">
+            <a href="index.html" class="logo">AGINGO <span>PHONES</span></a>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="shop.html">Shop</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="cart-icon-container">
+                <a href="cart.html" class="cart-icon" style="border-color: var(--accent-blue); background: rgba(37, 99, 235, 0.15);">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span id="cart-count">0</span>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <main class="cart-page container">
+        <h2 class="page-title"><i class="fas fa-shopping-basket"></i> Your Shopping Desk</h2>
+        <div class="cart-wrapper">
+            
+            <div class="cart-items-column">
+                <div id="cart-items-container">
+                    <!-- Cart items dynamically rendered by javascript/app.js -->
+                </div>
+            </div>
+
+            <div class="cart-summary-column">
+                <div class="summary-card">
+                    <h3>Order Summary</h3>
+                    <hr>
+                    <div class="summary-row">
+                        <span>Items Subtotal</span>
+                        <span id="summary-subtotal">GH₵0</span>
+                    </div>
+                    <div class="summary-row">
+                        <span>Logistics & Delivery</span>
+                        <span class="delivery-notice">Negotiable on WhatsApp</span>
+                    </div>
+                    <hr>
+                    <div class="summary-row total-row">
+                        <span>Total Due</span>
+                        <span id="summary-total">GH₵0</span>
+                    </div>
+                    <button id="whatsapp-checkout-btn" class="checkout-btn"><i class="fab fa-whatsapp"></i> Dispatch Order to WhatsApp</button>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <footer>
+        <div class="container footer-content">
+            <a href="index.html" class="logo">AGINGO <span>PHONES</span></a>
+            <div class="social-links">
+                <a href="#" class="social-icon facebook" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                <a href="#" class="social-icon instagram" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                <a href="#" class="social-icon tiktok" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+                <a href="#" class="social-icon x-twitter" aria-label="X (Twitter)"><i class="fab fa-x-twitter"></i></a>
+                <a href="#" class="social-icon snapchat" aria-label="Snapchat"><i class="fab fa-snapchat"></i></a>
+            </div>
+            <p>&copy; 2026 AGINGO PHONES & ACCESSORIES. All Rights Reserved. Designed for Visual Excellence.</p>
+        </div>
+    </footer>
+
+    <script src="javascript/app.js"></script>
+</body>
+
+</html>
